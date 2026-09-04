@@ -1,6 +1,6 @@
 /*
- * {Copyright (c) 2023 Qualcomm Innovation Center, Inc.
- * All rights reserved. SPDX-License-Identifier: BSD-3-Clause-Clear}
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
  */
 ///////////////////////////////////////////////////////////////////////////////
 // THIS FILE IS IMMUTABLE. DO NOT EDIT IN ANY CASE.                          //
@@ -27,4 +27,5 @@ parcelable AONRegisterInfo {
   vendor.qti.hardware.camera.aon.AONServiceType srvType;
   vendor.qti.hardware.camera.aon.FDRegisterInfo fdRegInfo;
   vendor.qti.hardware.camera.aon.QRRegisterInfo qrRegInfo;
+  @nullable vendor.qti.hardware.camera.aon.HDRegisterInfo hdRegInfo;
 }
