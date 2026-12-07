@@ -1,6 +1,6 @@
 /*
- * {Copyright (c) 2023 Qualcomm Innovation Center, Inc.
- * All rights reserved. SPDX-License-Identifier: BSD-3-Clause-Clear}
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
  */
 ///////////////////////////////////////////////////////////////////////////////
 // THIS FILE IS IMMUTABLE. DO NOT EDIT IN ANY CASE.                          //
@@ -26,6 +26,7 @@ enum AONServiceType {
   FaceDetect = 0,
   FaceDetectPro = 1,
   QRCode = 2,
+  HandDetect = 3,
   VendorDefinedStart = 0x1000000,
   VendorDefinedEnd,
 }

@@ -1,6 +1,6 @@
 /*
- * {Copyright (c) 2023 Qualcomm Innovation Center, Inc.
- * All rights reserved. SPDX-License-Identifier: BSD-3-Clause-Clear}
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear 
  */
 ///////////////////////////////////////////////////////////////////////////////
 // THIS FILE IS IMMUTABLE. DO NOT EDIT IN ANY CASE.                          //
@@ -27,4 +27,5 @@ parcelable AONCallbackEvent {
   vendor.qti.hardware.camera.aon.FDEvtInfo fdEvtInfo;
   vendor.qti.hardware.camera.aon.FDProEvtInfo fdProEvtInfo;
   vendor.qti.hardware.camera.aon.QREvtInfo qrEvtInfo;
+  @nullable vendor.qti.hardware.camera.aon.HDEvtInfo hdEvtInfo;
 }
